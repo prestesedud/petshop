@@ -76,7 +76,7 @@ src/
 =======
 - Landing page moderna
 - Layout responsivo
-- Componentização com React
+n- Componentização com React
 - Otimização com Next.js
 >>>>>>> 1643fd5 (Initial commit from Create Next App)
 
