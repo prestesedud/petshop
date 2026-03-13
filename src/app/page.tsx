@@ -1,9 +1,13 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 6432157 (first commit)
 import { About } from './_components/about';
 import { Footer } from './_components/footer';
 import { Hero } from './_components/hero';
 import { Services } from './_components/services';
 import { Testimonials } from './_components/testimonials';
+<<<<<<< HEAD
 
 export default function Home() {
   return (
@@ -79,5 +83,17 @@ export default function Home() {
       </main>
     </div>
 >>>>>>> 1643fd5 (Initial commit from Create Next App)
+=======
+
+export default function Home() {
+  return (
+    <main>
+      <Hero />
+      <About />
+      <Services />
+      <Testimonials />
+      <Footer />
+    </main>
+>>>>>>> 6432157 (first commit)
   );
 }

@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
@@ -8,6 +9,11 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+=======
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+>>>>>>> 6432157 (first commit)
 
 <<<<<<< HEAD
 :root {
@@ -24,6 +30,9 @@
   --color-foreground: var(--foreground);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 6432157 (first commit)
   --font-sans: var(--font-montserrat);
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -197,6 +206,7 @@
 
 body {
 <<<<<<< HEAD
+<<<<<<< HEAD
   font-family: var(--font-montserrat);
 =======
   background: var(--background);
@@ -286,3 +296,7 @@ body {
   }
 }
 >>>>>>> dfa30ff (feat: initial commit)
+=======
+  font-family: var(--font-montserrat);
+}
+>>>>>>> 6432157 (first commit)
