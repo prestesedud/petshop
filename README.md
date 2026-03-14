@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐶 Petshop Landing Page
 
-## Getting Started
+Uma landing page moderna para um petshop, desenvolvida para apresentar serviços, produtos e informações do negócio de forma clara e responsiva.
 
-First, run the development server:
+## 🚀 Tecnologias utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+* Next.js
+* React
+* TypeScript
+* TailwindCSS
+
+## 📸 Preview
+
+Adicione aqui prints da aplicação.
+
+Exemplo:
+
+![preview](./public/preview.png)
+
+## ⚙️ Como rodar o projeto
+
+Clone o repositório:
+
+```
+git clone https://github.com/prestesedu/petshop.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Entre na pasta do projeto:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+cd petshop
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Instale as dependências:
 
-## Learn More
+```
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+Execute o projeto:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Depois abra no navegador:
 
-## Deploy on Vercel
+```
+http://localhost:3000
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📂 Estrutura do projeto
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+ ├─ app
+ ├─ components
+ ├─ styles
+ └─ services
+```
+
+## 📌 Funcionalidades
+
+* Landing page moderna
+* Layout responsivo
+* Componentização com React
+* Otimização com Next.js
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento frontend utilizando Next.js e boas práticas de componentização.
+
+## 👨‍💻 Autor
+
+Este projeto foi desenvolvido apenas a mérito de aprendizado, se trata de uma réplica que fiz acompanhando o youtuber e programador - Sujeito Progamador.
+Aqui está o link da aula: https://www.youtube.com/watch?v=5tpX4iTdg5A
+
