@@ -88,7 +88,3 @@ Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento fronten
 
 Este projeto foi desenvolvido apenas a mérito de aprendizado, se trata de uma réplica que fiz acompanhando o youtuber e programador - Sujeito Progamador.
 Aqui está o link da aula: https://www.youtube.com/watch?v=5tpX4iTdg5A
-<<<<<<< HEAD
-
-=======
->>>>>>> 1643fd5 (Initial commit from Create Next App)
