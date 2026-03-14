@@ -4,17 +4,15 @@ Uma landing page moderna para um petshop, desenvolvida para apresentar serviços
 
 ## 🚀 Tecnologias utilizadas
 
-<<<<<<< HEAD
-* Next.js
-* React
-* TypeScript
-* TailwindCSS
-=======
 - Next.js
 - React
 - TypeScript
 - TailwindCSS
->>>>>>> 1643fd5 (Initial commit from Create Next App)
+
+* Next.js
+* React
+* TypeScript
+* TailwindCSS
 
 ## 📸 Preview
 
@@ -52,33 +50,30 @@ npm run dev
 
 Depois abra no navegador:
 
-```
 http://localhost:3000
-```
 
 ## 📂 Estrutura do projeto
 
-```
 src/
- ├─ app
- ├─ components
- ├─ styles
- └─ services
-```
+├─ app
+├─ components
+├─ styles
+└─ services
 
 ## 📌 Funcionalidades
 
 <<<<<<< HEAD
+
+- Landing page moderna
+- Layout responsivo
+- Componentização com React
+- Otimização com Next.js
+
 * Landing page moderna
 * Layout responsivo
 * Componentização com React
 * Otimização com Next.js
-=======
-- Landing page moderna
-- Layout responsivo
-n- Componentização com React
-- Otimização com Next.js
->>>>>>> 1643fd5 (Initial commit from Create Next App)
+  > > > > > > > 1643fd5 (Initial commit from Create Next App)
 
 ## 🎯 Objetivo do projeto
 
@@ -88,3 +83,5 @@ Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento fronten
 
 Este projeto foi desenvolvido apenas a mérito de aprendizado, se trata de uma réplica que fiz acompanhando o youtuber e programador - Sujeito Progamador.
 Aqui está o link da aula: https://www.youtube.com/watch?v=5tpX4iTdg5A
+
+<img src="./public/petshop-animation.gif" alt="gif animação" />
