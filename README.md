@@ -62,8 +62,6 @@ src/
 
 ## 📌 Funcionalidades
 
-<<<<<<< HEAD
-
 - Landing page moderna
 - Layout responsivo
 - Componentização com React
@@ -73,7 +71,6 @@ src/
 * Layout responsivo
 * Componentização com React
 * Otimização com Next.js
-  > > > > > > > 1643fd5 (Initial commit from Create Next App)
 
 ## 🎯 Objetivo do projeto
 
@@ -83,5 +80,7 @@ Este projeto foi desenvolvido com o objetivo de praticar desenvolvimento fronten
 
 Este projeto foi desenvolvido apenas a mérito de aprendizado, se trata de uma réplica que fiz acompanhando o youtuber e programador - Sujeito Progamador.
 Aqui está o link da aula: https://www.youtube.com/watch?v=5tpX4iTdg5A
+
+## 🎬 Demonstração do projeto
 
 <img src="./public/petshop-animation.gif" alt="gif animação" />
